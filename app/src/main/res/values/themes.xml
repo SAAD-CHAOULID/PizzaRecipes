@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.PizzaRecipes" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+    </style>
+
+    <style name="Theme.PizzaRecipes" parent="Base.Theme.PizzaRecipes">
+        <item name="android:windowBackground">#FFB74D</item>
+    </style>
+
+    <style name="Theme.Splash" parent="Theme.PizzaRecipes">
+        <item name="android:windowBackground">#FFB74D</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>
