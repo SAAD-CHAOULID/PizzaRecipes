@@ -1,10 +1,11 @@
 
 
-https://github.com/user-attachments/assets/47d0416f-a3a9-4f94-b4a3-617d3828a538
 
 # Pizza Recipes - Application Android
 
 Une application Android complète pour découvrir et explorer des recettes de pizzas. Parfait pour les amateurs de pizza qui veulent trouver l'inspiration !
+https://github.com/user-attachments/assets/47d0416f-a3a9-4f94-b4a3-617d3828a538
+
 
 # Aperçu
 
